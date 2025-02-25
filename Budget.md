@@ -1,6 +1,6 @@
-# 🚀 Budget-Friendly Data Lake Architecture (Under ₹3,00,000/year)
+# Budget-Friendly Data Lake Architecture (Under ₹3,00,000/year)
 
-## 💰 Budget Breakdown (₹25,000/month)
+## Budget Breakdown (₹25,000/month)
 
 | **Category**              | **Recommended Tools**                    | **Estimated Monthly Cost (₹)** |
 |---------------------------|----------------------------------------|------------------------------|
@@ -15,7 +15,7 @@
 
 ---
 
-## 🚀 Total Estimated Budget (Under ₹3,00,000/year)
+## Total Estimated Budget (Under ₹3,00,000/year)
 ✅ **Minimum Setup Cost:** **₹15,000/month (~₹1.8 Lakh/year)**  
 ✅ **Maximum Setup Cost:** **₹25,000/month (~₹3.0 Lakh/year)**  
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 🛠️ Recommended Lean Data Lake Stack
+## Recommended Lean Data Lake Stack
 ✅ **Storage:** AWS S3 Standard (for raw data) + Glacier (for archive)  
 ✅ **Ingestion:** Airbyte (Free Tier) + Kafka (Basic)  
 ✅ **Processing:** Apache Spark (on AWS EMR with Spot Instances)  
